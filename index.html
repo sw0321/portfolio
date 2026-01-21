@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Creative Developer</title>
+    <meta name="description" content="A minimal, modern portfolio site featuring a Bento Grid layout.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-gradient"></div>
+    
+    <main class="bento-container">
+        <!-- Hero Section -->
+        <section class="card hero fade-in">
+            <div class="hero-content">
+                <h1>Portfolio</h1>
+                <p class="tagline">Creative Developer & UI/UX Enthusiast</p>
+                <div class="social-links">
+                    <a href="#" class="social-btn" aria-label="GitHub">GitHub</a>
+                    <a href="#" class="social-btn" aria-label="Twitter">Twitter</a>
+                    <a href="#" class="social-btn" aria-label="LinkedIn">LinkedIn</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Project 1 (Large) -->
+        <section class="card project-large fade-in">
+            <div class="card-content">
+                <div class="project-header">
+                    <span class="project-tag">iOS / Swift</span>
+                    <h3>Finance Tracker App</h3>
+                </div>
+                <p class="project-desc">A comprehensive personal finance application with real-time budget tracking and investment analysis.</p>
+                <div class="project-links">
+                    <a href="#" class="link-text">View Project &rarr;</a>
+                </div>
+                <div class="project-preview preview-finance"></div>
+            </div>
+        </section>
+
+        <!-- Project 2 (Medium) -->
+        <section class="card project-medium fade-in">
+            <div class="card-content">
+                <div class="project-header">
+                    <span class="project-tag">React / Node.js</span>
+                    <h3>E-commerce Dashboard</h3>
+                </div>
+                <p class="project-desc">high-performance analytics dashboard for online retailers.</p>
+                <div class="project-links">
+                    <a href="#" class="link-text">Demo</a>
+                    <a href="#" class="link-text">GitHub</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="card skills-card fade-in">
+            <h3>Tech Stack</h3>
+            <div class="skills-grid">
+                <span class="skill-tag">JavaScript</span>
+                <span class="skill-tag">React</span>
+                <span class="skill-tag">TypeScript</span>
+                <span class="skill-tag">Node.js</span>
+                <span class="skill-tag">Next.js</span>
+                <span class="skill-tag">CSS3</span>
+                <span class="skill-tag">Three.js</span>
+                <span class="skill-tag">Git</span>
+            </div>
+        </section>
+
+        <!-- Project 3 (Small) -->
+        <section class="card project-small fade-in">
+            <div class="card-content">
+                <div class="project-header">
+                    <span class="project-tag">Python</span>
+                    <h3>AI Chatbot</h3>
+                </div>
+                <p class="project-desc">NLP-based support bot.</p>
+            </div>
+        </section>
+
+        <!-- About/Bio -->
+        <section class="card bio-card fade-in">
+            <h3>About Me</h3>
+            <p>Passionate about building intuitive digital experiences. transform complex problems into minimal, elegant solutions.</p>
+        </section>
+
+        <!-- Contact/Footer -->
+        <footer class="card footer-card fade-in">
+            <p>&copy; 2026 Portfolio. All Rights Reserved.</p>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
